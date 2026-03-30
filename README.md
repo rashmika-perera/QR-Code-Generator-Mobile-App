@@ -1,4 +1,5 @@
 # Welcome to your Expo app 👋
+![WhatsApp Image 2026-03-30 at 22 01 50](https://github.com/user-attachments/assets/c7096638-ee8a-4940-8074-7a2eca90f6cd)
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
